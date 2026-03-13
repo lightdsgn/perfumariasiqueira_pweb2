@@ -11,7 +11,7 @@
 
 <body>
 
-<nav class="navbar navbar-expand-lg navbar-dark " style="background-color: #000;">
+<nav class="navbar navbar-expand-lg navbar-dark " style="background-color: #000; border-bottom: 3px solid #A57529;">
 <div class="container" style="padding-top: 5px; font-family:Sora">
 
 <a class="navbar-brand d-flex align-items-center" href="/">

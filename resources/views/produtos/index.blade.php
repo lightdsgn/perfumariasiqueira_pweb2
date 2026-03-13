@@ -32,8 +32,9 @@
                         <th>Nome</th>
                         <th>Marca</th>
                         <th>Descrição</th>
-                        <th>Preço</th>
                         <th>Categoria</th>
+                        <th>Preço</th>
+                        
                         <th>Estoque</th>
                     </tr>
                 </thead>

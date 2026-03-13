@@ -2,8 +2,8 @@
 
 @section('content')
 
-<div class="container mt-4" style="font-family:Sora">
-
+<div class="container mt-4" style="font-family:Sora; align-items: center; justify-content: center; display: flex; flex-direction: column;">
+<img src="https://storage.googleapis.com/bosta-files/sllr_store_images/NzE2NjI2X18yMDI0LTEyLTIzVDE1OjMyOjUwLjQwMFpfWG1hc18yMl9HaWZ0X0ZpbmRlcl8xNDQweDYxN18xLmpwZWc=.jpeg" alt="" style="width:80%; text-align: center; border-radius: 10px; margin-bottom: 30px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
 <div class="text-center mb-5">
 
     <h2 class="fw-bold">Bem-vindo ao sistema da Perfumaria Siqueira</h2>
