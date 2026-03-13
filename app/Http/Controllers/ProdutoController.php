@@ -22,15 +22,26 @@ class ProdutoController extends Controller
     public function create()
     {
         return view('produtos.create');
+
     }
 
     /**
      * Store a newly created resource in storage.
      */
-    public function store(Request $request)
-    {
-        //
-    }
+  public function store(Request $request)
+{
+    Produto::create([
+        'nome' => $request->nome,
+        'marca' => $request->marca,
+        'descricao' => $request->descricao,
+        'preco' => $request->preco,
+        'estoque' => $request->estoque,
+        'imagem' => $request->imagem,
+        'categoria' => $request->categoria,
+    ]);
+
+    return redirect()->route('produtos.index');
+}
 
     /**
      * Display the specified resource.

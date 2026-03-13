@@ -7,6 +7,15 @@ use Illuminate\Database\Eloquent\Model;
 
 class Produto extends Model
 {
-    /** @use HasFactory<\Database\Factories\ProdutoFactory> */
-    use HasFactory;
+
+    protected $fillable = [
+        'nome',
+        'marca',
+        'descricao',
+        'preco',
+        'estoque',
+        'imagem',
+        'categoria'
+    ];
+
 }

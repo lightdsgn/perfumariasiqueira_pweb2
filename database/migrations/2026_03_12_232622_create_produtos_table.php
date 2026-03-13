@@ -19,6 +19,8 @@ return new class extends Migration
             $table->text('descricao')->nullable();
             $table->decimal('preco', 10, 2);
             $table->integer('estoque')->default(0);
+            $table->string('categoria')->nullable();
+            $table->string('imagem')->nullable();
             $table->timestamps();
         });
     }

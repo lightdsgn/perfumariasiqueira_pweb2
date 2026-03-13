@@ -1,28 +1,42 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-br">
 <head>
-    <title>Perfumaria Siqueira</title>
+<meta charset="UTF-8">
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<title>Perfumaria Siqueira</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
 </head>
 
 <body>
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-    <div class="container">
+<nav class="navbar navbar-expand-lg navbar-dark " style="background-color: #000;">
+<div class="container" style="padding-top: 5px; font-family:Sora">
 
-        <a class="navbar-brand" href="/">Perfumaria Siqueira</a>
+<a class="navbar-brand d-flex align-items-center" href="/">
 
-        <div class="navbar-nav">
-            <a class="nav-link" href="/">Home</a>
-            <a class="nav-link" href="/produtos">Produtos</a>
-            <a class="nav-link" href="/clientes">Clientes</a>
-            <a class="nav-link" href="/pedidos">Pedidos</a>
-        </div>
+<img src="{{ asset('img/logo.png') }}" 
+     alt="logo"
+     style="width:250px; margin:-50px;">
 
-    </div>
+
+
+</a>
+
+
+<div class="navbar-nav ms-auto">
+
+<a class="nav-link" href="/">Home</a>
+<a class="nav-link" href="/produtos">Produtos</a>
+<a class="nav-link" href="/clientes">Clientes</a>
+<a class="nav-link" href="/pedidos">Pedidos</a>
+
+</div>
+
+</div>
 </nav>
+
 
 <div class="container mt-4">
 

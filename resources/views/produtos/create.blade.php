@@ -1,30 +1,29 @@
-@extends('layouts.app')
+<h1>Novo Produto</h1>
 
-@section('content')
+<form action="{{ route('produtos.store') }}" method="POST">
+@csrf
 
+<label>Nome</label>
+<input type="text" name="nome">
 
-<h1>Lista de Produtos</h1>
+<label>Marca</label>
+<input type="text" name="marca">
 
-<a href="{{ route('produtos.create') }}">Cadastrar Produto</a>
+<label>Descrição</label>
+<textarea name="descricao"></textarea>
 
-<table border="1">
-    <tr>
-        <th>ID</th>
-        <th>Nome</th>
-        <th>Marca</th>
-        <th>Preço</th>
-        <th>Estoque</th>
-        <th>Imagem</th>
-    </tr>
+<label>Preço</label>
+<input type="number" step="0.01" name="preco">
 
-    @foreach($produtos as $produto)
-    <tr>
-        <td>{{ $produto->id }}</td>
-        <td>{{ $produto->nome }}</td>
-        <td>{{ $produto->marca }}</td>
-        <td>{{ $produto->preco }}</td>
-        <td>{{ $produto->estoque }}</td>
-        <td>{{ $produto->imagem }}</td>
-    </tr>
-    @endforeach
-</table>
+<label>Estoque</label>
+<input type="number" name="estoque">
+
+<label>Imagem</label>
+<input type="text" name="imagem">
+
+<label>Categoria</label>
+<input type="text" name="categoria">
+
+<button type="submit">Salvar</button>
+
+</form>

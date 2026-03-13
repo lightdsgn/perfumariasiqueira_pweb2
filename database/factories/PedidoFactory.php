@@ -21,6 +21,7 @@ class PedidoFactory extends Factory
             'cliente_id' => $this->faker->randomElement([1, 2, 3, 4, 5]),
             'data_pedido' => $this->faker->date(),
             'valor_total' => $this->faker->randomFloat(2, 10, 1000),    
+            'status' => $this->faker->randomElement(['Pendente', 'Pago','Enviado', 'Entregue', 'Cancelado']),
 
         ];
     }

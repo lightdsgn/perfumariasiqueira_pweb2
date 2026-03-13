@@ -17,6 +17,7 @@ return new class extends Migration
             $table->foreignId('cliente_id')->constrained('clientes');
             $table->date('data_pedido');
             $table->decimal('valor_total', 10, 2);
+            $table->enum('status', ['Pendente', 'Pago','Enviado', 'Entregue', 'Cancelado'])->default('Pendente');
             $table->timestamps();
         });
     }

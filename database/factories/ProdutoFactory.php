@@ -19,9 +19,13 @@ class ProdutoFactory extends Factory
     {
         return [
             'nome' => $this->faker->word(),
+            'marca' => $this->faker->company(),
             'descricao' => $this->faker->sentence(),
             'preco' => $this->faker->randomFloat(2, 10, 500),
             'estoque' => $this->faker->numberBetween(0, 100),
+            'categoria' => $this->faker->randomElement(['Perfume', 'Loção', 'Desodorante', 'Kit']),
+            'imagem' => $this->faker->imageUrl(400, 400, 'products', true),
+            
         ];
     }
 }

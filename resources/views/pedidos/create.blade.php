@@ -15,6 +15,14 @@
 <label>Valor Total:</label>
 <input type="text" name="valor_total"><br><br>
 
+<label>Status:</label>
+<select name="status">
+    <option value="Pendente">Pendente</option>
+    <option value="Pago">Pago</option>
+    <option value="Enviado">Enviado</option>
+    <option value="Entregue">Entregue</option>
+    <option value="Cancelado">Cancelado</option>
+
 <button type="submit">Salvar</button>
 
 </form>
